@@ -1058,7 +1058,6 @@ export default function App() {
       />
       
       <main className="flex-1 overflow-y-auto flex flex-col min-w-0">
-        {/* ---- This is the section we've updated ---- */}
         <div className="flex items-center justify-between h-16 px-4 border-b border-slate-800 flex-shrink-0">
             <h2 className="text-base font-semibold text-slate-400">
                 Integrated Business Planning (IBP) Prototype for MES
